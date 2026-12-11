@@ -2,6 +2,8 @@
 
 WestLine RP est le site vitrine d’un serveur francophone de jeu de rôle sur FiveM. Il présente l’univers du serveur et son équipe, oriente les nouveaux joueurs vers la communauté et permet de consulter le classement mensuel des votes.
 
+![Page d’accueil de WestLine RP sur ordinateur](docs/accueil-westline.jpg)
+
 ## Fonctionnalités
 
 - **Découvrir le serveur** — accueil, aperçu de l’univers et liens pour rejoindre la communauté.
