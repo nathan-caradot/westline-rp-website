@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+*.log
+.env*
+!.env.example
+.local-state/
+/tmp/
+*.tsbuildinfo
+/next-env.d.ts
+/design-qa.md
